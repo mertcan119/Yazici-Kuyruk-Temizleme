@@ -1,0 +1,3 @@
+- gorev-olusturma.ps1 içerisinde ki PowerShell kodları Yönetici olarak açılmış bir PowerShell üzerinden çalıştırılarak, Görev zamanlayıcıya "Spooler Temizleme" adında bir task oluşur.
+
+- YAZICI-KUYRUK-TEMIZLEME.bat çalıştırıldığında varsayılan yazıcı üzerinde ki kuyrukta kalan yazdırma işleri silinir. 
